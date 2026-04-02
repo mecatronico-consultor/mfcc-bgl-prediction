@@ -1,5 +1,5 @@
 # mfcc-bgl-prediction
-Carpeta análisis 2, correspondiente a la implementación del método MFCC propuesto por Kermani, dentro del contexto del dataset MUST
+(Carpeta análisis 2 de mis archivos), correspondiente a la implementación del método MFCC propuesto por Kermani, dentro del contexto del dataset MUST
 Instrucciones:
 1. El script generar_dataset_final.py genera el dataset que extrae las características MFCC
 2. El script entrenar_modelo_final.py Implementa el model SVR implementado por kermani en el paper de referencia y realiza validación cruzada en cinco pliegues (esto podría generar data leakage, se comentará después en reunión)
